@@ -4,7 +4,7 @@ Backend desarrollado con **Node.js**, **Express** y **Mongoose** para la tienda 
 
 ---
 
-## 🛠️ Tecnologías utilizadas
+## Tecnologías utilizadas
 
 - **Node.js** — entorno de ejecución
 - **Express** — framework web
@@ -16,7 +16,7 @@ Backend desarrollado con **Node.js**, **Express** y **Mongoose** para la tienda 
 
 ---
 
-## 📁 Estructura del proyecto
+##  Estructura del proyecto
 
 ```
 backend/
@@ -44,7 +44,7 @@ backend/
 
 ---
 
-## 🚀 Guía para iniciar el proyecto desde cero
+##  Guía para iniciar el proyecto desde cero
 
 ### Requisitos previos
 - Tener instalado **Node.js** (versión 18 o superior)
@@ -74,7 +74,7 @@ Dentro de la carpeta `el-bordo-backend`, crear un archivo llamado `.env` con el 
 
 ```
 PORT=5000
-MONGODB_URI=mongodb+srv://elbordo_user:TU_PASSWORD@cluster0.gvyox3x.mongodb.net/elbordo?retryWrites=true&w=majority&appName=Cluster0
+MONGODB_URI=mongodb+srv://<usuario>:<password>@<cluster>.mongodb.net/elbordo?retryWrites=true&w=majority&appName=Cluster0
 JWT_SECRET=elbordo_jwt_secret_clave_muy_segura_2024
 ```
 
@@ -93,9 +93,9 @@ node src/seed.js
 Deberías ver:
 ```
 Conectado a MongoDB Atlas
-✅ Usuario creado: admin@admin.com (admin)
-✅ Usuario creado: cliente@cliente.com (client)
-🎉 Seed completado!
+Usuario creado: admin@admin.com (admin)
+Usuario creado: cliente@cliente.com (client)
+Seed completado!
 ```
 
 ### Paso 5 — Iniciar el backend
@@ -130,7 +130,7 @@ Si no se abre solo, escribí manualmente en el navegador: `http://localhost:3000
 
 ---
 
-## 🔗 Endpoints disponibles
+## Endpoints disponibles
 
 ### Autenticación
 
@@ -168,7 +168,7 @@ Si no se abre solo, escribí manualmente en el navegador: `http://localhost:3000
 
 ---
 
-## 📦 Funcionalidades del modelo de Producto
+## Funcionalidades del modelo de Producto
 
 - **Imágenes múltiples** — imagen principal + hasta 5 adicionales
 - **Stock** — control de inventario con alertas visuales
@@ -178,7 +178,7 @@ Si no se abre solo, escribí manualmente en el navegador: `http://localhost:3000
 
 ---
 
-## 👥 Usuarios de prueba para corrección
+## Usuarios de prueba para corrección
 
 ```
 ADMIN
@@ -194,7 +194,7 @@ CLIENTE
 
 ---
 
-## 👨‍💻 Desarrollado por
+##  Desarrollado por
 
 **Agustín Bazán** — Proyecto Integrador Final
 Carrera: Desarrollo Web Full Stack — EIT
